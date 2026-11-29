@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75373,
-  "versionName": "6.75 (V75373 · 1252 저장후 화면 수정)",
-  "apkUrl": "https://drive.google.com/file/d/1Dh36ZJuPOwgQGogmNdOkxjmJlrMWWsZG/view?usp=drivesdk",
-  "notice": "⚓ 로또645 기존앱 V75373 수정 업데이트입니다. 제1252회 분석 조합을 최초 저장한 뒤 비활성 구형 P2/R16 방송 경로를 자동 호출하던 문제를 바로잡았습니다. 저장 후에는 기존 잠금 20조합을 분석 화면에 표시하며 재생성·덮어쓰지 않습니다. 패키지와 기존 서명을 유지한 덮어쓰기 업데이트입니다. 실제 Android 휴대전화 설치 후 동작과 기존 원장 보존은 확인이 필요합니다.",
-  "noticeId": "LOTTO645-20261129-75373-1252-POSTSAVE-ROUTE",
-  "publishedAt": "2026-11-29T14:00:00+09:00",
+  "versionCode": 75374,
+  "versionName": "6.75 (V75374 · 1252 저장 후 오류 복구)",
+  "apkUrl": "https://drive.google.com/file/d/1Olo1IkjMMEwXc-fpaMg9ABkxDPk5Aw2H/view?usp=drivesdk",
+  "notice": "⚓ 로또645 기존앱 V75374 수정 업데이트입니다. 제1252회 분석 중 20조합이 저장된 뒤 구형 P2/R16 후처리 오류가 발생해도 기존 저장 조합을 읽기 전용 분석 화면에 엽니다. 조합을 재생성하거나 덮어쓰지 않습니다. 기존 앱 위에 업데이트 설치하고 앱을 삭제하지 마십시오. 기존 패키지와 소유자 서명을 유지했습니다.",
+  "noticeId": "LOTTO645-20261129-75374-1252-SAVED-RECOVERY",
+  "publishedAt": "2026-11-29T14:48:17+09:00",
   "enabled": true
 }
