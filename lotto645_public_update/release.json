@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75369,
-  "versionName": "6.75 (V75369 · 1252회 B14 후보 14수·20조합 표시 및 홈 버전 정정)",
-  "apkUrl": "https://drive.google.com/file/d/1em8Ds0bGJBkOcyzuqlCD-MZrZAEPLWo0/view",
-  "notice": "⚓ 로또645 V75369: 기존 홈 화면 디자인·버튼 배치·기기별 B14 엔진·구매/확정/성적 DB는 유지하고, 제1252회 사전분석의 후보 14수와 4개 방 20조합이 전체방/분석 화면에서 표시되지 않던 연결을 수정했습니다. 1251회까지의 기록만 사용하여 기기별 B14 후보 14수 × 4방, 방별 5조합을 미저장 미리보기로 계산합니다. 추첨 전에는 성적을 계산하거나 B14 연구원장·구매원장에 자동 저장하지 않습니다. 홈 상단에 오래 남아 있던 고정 문구 Ver. V75359도 실제 APK 빌드 버전인 V75369로 고쳤습니다. 동일 인증서 APK v2/v3 서명 및 무결성 검사, 2개 시험 시드의 제1252회 계산·이전 1251회 조회·1253회 차단 및 무저장 동작 시험을 통과했습니다. 실제 휴대폰 설치·방송 음성 등은 확인이 필요합니다. 앱 삭제 없이 덮어쓰기 설치하고 DB는 먼저 백업하십시오.",
-  "noticeId": "LOTTO645-20261124-75369-B14-FUTURE-CANDIDATES-VERSION-BADGE",
-  "publishedAt": "2026-11-24T21:16:16+09:00",
+  "versionCode": 75370,
+  "versionName": "6.75 (V75370 · 실장 독립 12수 엔진)",
+  "apkUrl": "https://drive.google.com/file/d/1xTj51D0s_jRCAUhlPLRm9JnFogXqEdjC/view?usp=drivesdk",
+  "notice": "⚓ 로또645 V75370 기존앱 업데이트입니다. 원문 특징 자료가 있어도 없어도 대상 회차 이전 당첨번호 이력으로 12수 후보와 4개 방 각 5조합(총 20조합)을 생성합니다. 원문 문장은 APK나 홈 화면에 표시하지 않습니다. 기존 앱을 삭제하지 말고, 설치 전 원장 백업 후 덮어쓰기 업데이트하십시오. 이번 수정은 생성 경로 보완이며 낙첨률 감소를 입증한 업데이트는 아닙니다. 실제 기기 설치·팝업 표시·DB 보존은 설치 후 확인이 필요합니다.",
+  "noticeId": "LOTTO645-20261129-75370-OWNER-12CANDIDATE-OPTIONAL-SOURCE",
+  "publishedAt": "2026-11-29T10:00:00+09:00",
   "enabled": true
 }
