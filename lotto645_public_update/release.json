@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75370,
-  "versionName": "6.75 (V75370 · 실장 독립 12수 엔진)",
-  "apkUrl": "https://drive.google.com/file/d/1xTj51D0s_jRCAUhlPLRm9JnFogXqEdjC/view?usp=drivesdk",
-  "notice": "⚓ 로또645 V75370 기존앱 업데이트입니다. 원문 특징 자료가 있어도 없어도 대상 회차 이전 당첨번호 이력으로 12수 후보와 4개 방 각 5조합(총 20조합)을 생성합니다. 원문 문장은 APK나 홈 화면에 표시하지 않습니다. 기존 앱을 삭제하지 말고, 설치 전 원장 백업 후 덮어쓰기 업데이트하십시오. 이번 수정은 생성 경로 보완이며 낙첨률 감소를 입증한 업데이트는 아닙니다. 실제 기기 설치·팝업 표시·DB 보존은 설치 후 확인이 필요합니다.",
-  "noticeId": "LOTTO645-20261129-75370-OWNER-12CANDIDATE-OPTIONAL-SOURCE",
-  "publishedAt": "2026-11-29T10:00:00+09:00",
+  "versionCode": 75371,
+  "versionName": "6.75 (V75371 · 1252 분석·저장 수정)",
+  "apkUrl": "https://drive.google.com/file/d/1wJcpJoubshGa7CcWsP9ieaT84kIsfvfu/view?usp=drivesdk",
+  "notice": "⚓ 로또645 기존앱 V75371 수정 업데이트입니다. 제1252회 분석 시 기기 추첨 이력(1251회)과 기존 통계표(1250회)가 달라 저장 영수증 검증이 실패하던 문제를 수정했습니다. 분석 통계와 저장 검증이 동일한 병합 이력을 사용합니다. 원문 특징 자료가 없어도 12수 후보와 4개 방 각 5조합(총 20조합)을 생성·저장할 수 있습니다. 기존 앱을 삭제하지 말고 덮어쓰기 업데이트하십시오. 과거 성적 개선이나 당첨 확률 상승을 의미하지 않으며, 실제 기기의 업데이트 팝업·설치·기존 원장 보존은 설치 후 확인이 필요합니다.",
+  "noticeId": "LOTTO645-20261129-75371-HISTORY-MERGE-SAVE-RECEIPT",
+  "publishedAt": "2026-11-29T13:00:00+09:00",
   "enabled": true
 }
