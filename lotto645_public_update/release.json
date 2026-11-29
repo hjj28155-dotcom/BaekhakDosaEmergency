@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75376,
-  "versionName": "6.75 (V75376 · 1252 방송 복구)",
-  "apkUrl": "https://drive.google.com/file/d/1sMopBc77TkCA0nHdZBHG2x2Wa2KjEH9E/view?usp=drivesdk",
-  "notice": "⚓ 로또645 기존앱 V75376 제1252회 방송 복구 업데이트입니다. 저장된 B14 20조합으로 앱 자체 방송을 구성하며, 구형 P2/R16 분석 경로를 호출하지 않습니다. 결과 미등록 시 조합 확정과 결과 대기까지만 방송합니다. 저장 조합을 재생성하거나 덮어쓰지 않습니다. 기존 앱 패키지와 소유자 서명을 유지했습니다. 앱을 삭제하지 말고 덮어쓰기 설치하십시오.",
-  "noticeId": "LOTTO645-20261129-75376-1252-BROADCAST-ROUTE",
-  "publishedAt": "2026-11-29T15:05:21+09:00",
+  "versionCode": 75377,
+  "versionName": "6.75 (V75377 · 1252 음성 방송 복원)",
+  "apkUrl": "https://drive.google.com/file/d/1xGUbnxE09uj7KLZ3a6H046wU5Io9m6ef/view?usp=drivesdk",
+  "notice": "⚓ 로또645 기존앱 V75377 제1252회 음성 방송 경로 복구 업데이트입니다. 저장된 20조합을 기존 회차이력 분기보다 먼저 기존 방송 자동재생 경로로 연결합니다. 기존 DB·조합·방송 음성 자산과 패키지/서명은 보존합니다. 기존 앱을 삭제하지 말고 덮어쓰기 설치하십시오.",
+  "noticeId": "LOTTO645-20261129-75377-1252-VOICE-RESTORE",
+  "publishedAt": "2026-11-29T17:22:00+09:00",
   "enabled": true
 }
