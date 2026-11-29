@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75377,
-  "versionName": "6.75 (V75377 · 1252 음성 방송 복원)",
-  "apkUrl": "https://drive.google.com/file/d/1xGUbnxE09uj7KLZ3a6H046wU5Io9m6ef/view?usp=drivesdk",
-  "notice": "⚓ 로또645 기존앱 V75377 제1252회 음성 방송 경로 복구 업데이트입니다. 저장된 20조합을 기존 회차이력 분기보다 먼저 기존 방송 자동재생 경로로 연결합니다. 기존 DB·조합·방송 음성 자산과 패키지/서명은 보존합니다. 기존 앱을 삭제하지 말고 덮어쓰기 설치하십시오.",
-  "noticeId": "LOTTO645-20261129-75377-1252-VOICE-RESTORE",
-  "publishedAt": "2026-11-29T17:22:00+09:00",
+  "versionCode": 75378,
+  "versionName": "6.75 (V75378 · 1252 방송 오류 수정)",
+  "apkUrl": "https://drive.google.com/file/d/1PHg6dvygfbLzUIhGrcqNeEyuNLO0b6bC/view?usp=drivesdk",
+  "notice": "⚓ 로또645 기존앱 V75378 제1252회 방송 점수 경로 오류 수정입니다. 정의되지 않은 scoreRows 호출을 제거하고 저장된 20조합과 결과자료로 점수를 구성합니다. 기존 앱과 DB·음성 자산은 보존합니다. 기존 앱을 삭제하지 말고 덮어쓰기 설치하십시오.",
+  "noticeId": "LOTTO645-20261129-75378-1252-SCOREROWS-FIX",
+  "publishedAt": "2026-11-29T17:40:00+09:00",
   "enabled": true
 }
