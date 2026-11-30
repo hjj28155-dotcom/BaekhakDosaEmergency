@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75381,
-  "versionName": "6.75 (V75381 · 원음성 복원·자동진행)",
+  "versionCode": 75382,
+  "versionName": "6.75 (V75382 · 업데이트 버전 정합)",
   "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
-  "notice": "⚓ 로또645 기존앱 업데이트 V75381입니다. V75380의 직전 회차 기기 TTS 경로를 제거하고 기존 녹음 여성 앵커 음성으로 복구했습니다. 해당 장면은 기존 음원 재생 완료(onended) 후 다음 장면으로 이어집니다. 직전 회차 번호·채점 설명은 녹음 음원 계획과 맞춰 표시합니다. 기존 앱 위에 덮어쓰기 설치하십시오. 번호 생성 엔진·저장 조합·성적 DB·음원 자료는 변경하지 않았습니다.",
-  "noticeId": "LOTTO645-20261130-75381-ORIGINAL-VOICE-AUTOPROGRESS",
+  "notice": "⚓ 로또645 기존앱 업데이트 V75382입니다. 이전판에 설치 버전이 75378로 고정되어 업데이트 팝업과 배지가 반복되는 오류가 있어 실제 설치 빌드 번호와 앱 표시를 75382로 일치시켰습니다. ‘업데이트 다운로드’는 Drive APK 페이지를 엽니다. 다운로드 후 알림 또는 내 파일의 APK를 열고 Android 설치 화면에서 ‘설치/업데이트’를 눌러야 적용됩니다. 다운로드만으로는 설치되지 않습니다. 앱을 삭제하지 말고 기존 앱 위에 덮어쓰십시오. 번호 생성 엔진·기록 DB·저장 조합은 변경하지 않았습니다.",
+  "noticeId": "LOTTO645-20261130-75382-UPDATER-VERSION-FIX",
   "publishedAt": "2026-11-30T00:00:00+09:00",
   "enabled": true
 }
