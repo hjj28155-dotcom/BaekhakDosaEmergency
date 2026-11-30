@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75380,
-  "versionName": "6.75 (V75380 · 회차 멘트 일치)",
+  "versionCode": 75381,
+  "versionName": "6.75 (V75381 · 원음성 복원·자동진행)",
   "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
-  "notice": "⚓ 로또645 기존앱 업데이트 V75380입니다. 직전 회차 설명, 당첨번호, 20조합 채점, 개선 점검에서 화면 문장과 기기 한국어 음성이 같은 문장을 사용하도록 수정했습니다. 방송 시작 소개에는 현재 회차와 분석 기준 회차를 포함합니다. 기존 앱 위에 덮어쓰기 설치하십시오. 엔진·저장 조합·성적 DB·기존 원본 앵커 음원 파일은 유지됩니다.",
-  "noticeId": "LOTTO645-20261130-75380-ROUND-NARRATION-SYNC",
+  "notice": "⚓ 로또645 기존앱 업데이트 V75381입니다. V75380의 직전 회차 기기 TTS 경로를 제거하고 기존 녹음 여성 앵커 음성으로 복구했습니다. 해당 장면은 기존 음원 재생 완료(onended) 후 다음 장면으로 이어집니다. 직전 회차 번호·채점 설명은 녹음 음원 계획과 맞춰 표시합니다. 기존 앱 위에 덮어쓰기 설치하십시오. 번호 생성 엔진·저장 조합·성적 DB·음원 자료는 변경하지 않았습니다.",
+  "noticeId": "LOTTO645-20261130-75381-ORIGINAL-VOICE-AUTOPROGRESS",
   "publishedAt": "2026-11-30T00:00:00+09:00",
   "enabled": true
 }
