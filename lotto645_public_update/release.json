@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75378,
-  "versionName": "6.75 (V75378 · 1252 방송 오류 수정)",
-  "apkUrl": "https://drive.google.com/file/d/1PHg6dvygfbLzUIhGrcqNeEyuNLO0b6bC/view?usp=drivesdk",
-  "notice": "⚓ 로또645 기존앱 V75378 제1252회 방송 점수 경로 오류 수정입니다. 정의되지 않은 scoreRows 호출을 제거하고 저장된 20조합과 결과자료로 점수를 구성합니다. 기존 앱과 DB·음성 자산은 보존합니다. 기존 앱을 삭제하지 말고 덮어쓰기 설치하십시오.",
-  "noticeId": "LOTTO645-20261129-75378-1252-SCOREROWS-FIX",
-  "publishedAt": "2026-11-29T17:40:00+09:00",
+  "versionCode": 75379,
+  "versionName": "6.75 (V75379 · 지난 회차 사후 방송)",
+  "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
+  "notice": "⚓ 로또645 기존앱 업데이트 V75379입니다. 현재 회차 방송 전에 직전 회차의 결과와 당시 20조합을 다시 채점해 설명하고, 당첨번호가 전체 조합에 빠졌는지 또는 조합별로 모이지 않았는지에 따라 다음 검증 항목을 안내합니다. 공식 결과와 앱 참고 결과를 구분하며 지난 회차 자료가 없거나 일치하지 않으면 원인을 추정하지 않고 현재 방송을 계속합니다. 기존 저장 조합·성적 DB·음성 자산을 보존합니다. 기존 앱을 삭제하지 말고 덮어쓰기 설치하십시오.",
+  "noticeId": "LOTTO645-20261130-75379-PRIOR-ROUND-RECAP",
+  "publishedAt": "2026-11-30T00:00:00+09:00",
   "enabled": true
 }
