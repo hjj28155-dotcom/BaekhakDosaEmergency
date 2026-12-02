@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75383,
-  "versionName": "6.75 (V75383 · 화면 설명·문장별 음성)",
+  "versionCode": 75384,
+  "versionName": "6.75 (V75384 · 기존 앵커 음성·자동 진행)",
   "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
-  "notice": "⚓ 로또645 기존앱 업데이트 V75383입니다. 방송 화면 안내 장면을 추가해 실전 조건 분석이 연구 재현 화면이며 실제 구매·당첨 판정이 아님을 설명하고, 아래 물음표가 당첨번호 대기 표시임을 안내합니다. 지난회차 안내·당첨번호·채점·개선 문장은 표시된 문장 그대로 한국어 음성으로 읽고 다음 장면으로 이어집니다. 문장 음성은 기기 한국어 음성(여성 음성 우선)을 사용합니다. ‘업데이트 다운로드’는 Drive 페이지를 엽니다. APK 다운로드 후 알림 또는 내 파일에서 열어 Android 설치 화면의 설치/업데이트를 눌러야 합니다. 기존 앱을 삭제하지 마십시오.",
-  "noticeId": "LOTTO645-20261130-75383-SCREEN-GUIDE-EXACT-SPEECH",
-  "publishedAt": "2026-11-30T00:00:00+09:00",
+  "notice": "⚓ 로또645 기존앱 업데이트 V75384입니다. 방송 음성을 기존 녹음 여성 앵커 음성으로 복원했고, 음원 재생이 끝나면 다음 장면으로 자동 진행합니다. 방송 화면 안내와 설명 문구는 유지했습니다. ‘업데이트 다운로드’는 Drive 페이지를 엽니다. APK 다운로드 후 알림 또는 내 파일에서 열어 Android 설치 화면의 설치/업데이트를 눌러야 적용됩니다. 기존 앱을 삭제하지 마십시오.",
+  "noticeId": "LOTTO645-20261202-75384-ORIGINAL-VOICE-AUTO-ADVANCE",
+  "publishedAt": "2026-12-02T14:20:00+09:00",
   "enabled": true
 }
