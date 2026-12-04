@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75384,
-  "versionName": "6.75 (V75384 · 기존 앵커 음성·자동 진행)",
+  "versionCode": 75385,
+  "versionName": "6.75 (V75385 · 앵커 녹음·멘트 정합)",
   "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
-  "notice": "⚓ 로또645 기존앱 업데이트 V75384입니다. 방송 음성을 기존 녹음 여성 앵커 음성으로 복원했고, 음원 재생이 끝나면 다음 장면으로 자동 진행합니다. 방송 화면 안내와 설명 문구는 유지했습니다. ‘업데이트 다운로드’는 Drive 페이지를 엽니다. APK 다운로드 후 알림 또는 내 파일에서 열어 Android 설치 화면의 설치/업데이트를 눌러야 적용됩니다. 기존 앱을 삭제하지 마십시오.",
-  "noticeId": "LOTTO645-20261202-75384-ORIGINAL-VOICE-AUTO-ADVANCE",
-  "publishedAt": "2026-12-02T14:20:00+09:00",
+  "notice": "⚓ 로또645 기존 앱 업데이트 V75385입니다. 방송 자막을 기존 여성 앵커 녹음 문장에 맞췄습니다. 직전 회차 자료가 없을 때는 다른 성적 녹음을 틀지 않고 자료 안내 화면을 보여준 뒤 자동으로 다음 장면으로 넘어갑니다. 기존 앱을 삭제하지 마십시오. ‘업데이트 다운로드’에서 APK를 받은 뒤 알림 또는 내 파일에서 열어 Android 설치 화면에서 설치/업데이트를 눌러야 적용됩니다.",
+  "noticeId": "LOTTO645-20261205-75385-CAPTION-VOICE-ALIGN",
+  "publishedAt": "2026-12-05T07:28:08+09:00",
   "enabled": true
 }
