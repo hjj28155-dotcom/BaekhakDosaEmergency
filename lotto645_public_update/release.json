@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75406,
-  "versionName": "6.83 (V75406 · 과거회차 분석·방송 연결 수정)",
+  "versionCode": 75407,
+  "versionName": "6.84 (V75407 · 업데이트 안내 반복 표시 수정)",
   "apkUrl": "https://drive.google.com/file/d/1KL999c-HXj9Xky013aEz64rHYCvh-jzw/view?usp=drivesdk",
-  "notice": "⚓ 로또645 V75406 업데이트입니다. 1252회 공식 당첨자료 연결과 기기별 분석 시드 경로를 보완하고, 과거회차 방송을 동일한 분석 자료에 연결했습니다. 기존 앱 기록과 당첨번호 자료는 유지하며 초기화하지 않습니다. 제1회차는 사후 재현 연구이며 실전 사전예측이나 당첨을 보장하지 않습니다.",
-  "noticeId": "LOTTO645-20261207-75406-REPLAY-BROADCAST-FIX",
+  "notice": "⚓ 로또645 V75407 업데이트입니다. V75406에서 내부 업데이트 판별값이 75402로 남아 업데이트 안내가 반복되던 문제를 수정했습니다. 앱이 자기 버전을 75407로 인식하도록 고쳤으며 기존 앱 기록과 당첨번호 자료는 초기화하지 않습니다. 제1회차는 사후 재현 연구이며 실전 사전예측이나 당첨을 보장하지 않습니다.",
+  "noticeId": "LOTTO645-20261207-75407-UPDATE-PROMPT-FIX",
   "publishedAt": "2026-12-07T13:00:00+09:00",
   "enabled": true
 }
