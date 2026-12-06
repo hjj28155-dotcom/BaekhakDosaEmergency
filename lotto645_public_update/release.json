@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75395,
-  "versionName": "6.75 (V75395 · 자동 장면전환·앵커 동작 수정)",
+  "versionCode": 75396,
+  "versionName": "6.75 (V75396 · 멘트 종료 대기 수정)",
   "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
-  "notice": "⚓ 로또645 V75395 업데이트입니다. 무료 기기 한국어 음성 재생 중 앵커 영상을 표시하고, 음성 종료 신호가 늦거나 누락되어도 다음 장면으로 자동 진행하도록 수정했습니다. 1252·1253회 분석·방송, 4개 방 20조합 표시, 결과 후 금주 회차 화면 복귀 수정도 포함합니다. 기존 분석·구매 기록은 보존됩니다.",
-  "noticeId": "LOTTO645-20261206-75395-AUTO-ADVANCE-ANCHOR",
-  "publishedAt": "2026-12-06T16:30:00+09:00",
+  "notice": "⚓ 로또645 V75396 업데이트입니다. 긴 한국어 멘트가 끝나기 전에 화면이 넘어가던 짧은 안전 타이머를 늘렸습니다. 정상 동작에서는 음성 종료 신호를 기다리고, 신호가 누락될 때만 여유 시간을 둔 뒤 다음 장면으로 진행합니다. 앵커 영상 재생 및 1252·1253회 분석·방송 수정도 포함합니다.",
+  "noticeId": "LOTTO645-20261206-75396-NARRATION-COMPLETION-TIMER",
+  "publishedAt": "2026-12-06T16:45:00+09:00",
   "enabled": true
 }
