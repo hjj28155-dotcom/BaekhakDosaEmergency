@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75399,
-  "versionName": "6.76 (V75399 · 기기별 미리보기 고정)",
+  "versionCode": 75400,
+  "versionName": "6.77 (V75400 · 통계 가중 엔진)",
   "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
-  "notice": "⚓ 로또645 V75399 업데이트입니다. 다음 회차 미리보기를 기기 환경별로 분리해 저장하고, 홈 화면과 방송이 같은 회차별 조합을 사용합니다. 같은 기기에서 해당 회차를 다시 열어도 번호가 유지됩니다. 기존 구매·확정 조합과 과거 분석 원장은 보존됩니다. 미리보기는 실제 구매·당첨 보장이 아닙니다.",
-  "noticeId": "LOTTO645-20261206-75399-DEVICE-PREVIEW-FIX",
-  "publishedAt": "2026-12-06T20:41:15+09:00",
+  "notice": "⚓ 로또645 V75400 통계 엔진 업데이트입니다. 금주 실전 분석은 직전 회차까지만 사용합니다. 과거 회차 재분석은 목표 회차 당첨번호를 후보 산출에서 제외하고 직전·직후 최대 100회씩의 공식 당첨 이력을 반영합니다. 업데이트 후 각 기기에서 첫 실행 시 앱 저장 분석·채점·미리보기·구매·확정 자료를 초기화하며 공식 당첨번호 이력은 유지합니다. 통계 조합은 당첨을 보장하지 않습니다.",
+  "noticeId": "LOTTO645-20261206-75400-STAT-SYMMETRIC-RESET",
+  "publishedAt": "2026-12-06T21:00:00+09:00",
   "enabled": true
 }
