@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75398,
-  "versionName": "6.75 (V75398 · 원본 여성 앵커 음성 복귀)",
+  "versionCode": 75399,
+  "versionName": "6.76 (V75399 · 기기별 미리보기 고정)",
   "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
-  "notice": "⚓ 로또645 V75398 업데이트입니다. 방송 음성을 기기 기본 음성에서 앱에 저장된 기존 여성 앵커 녹음으로 통일했습니다. 도입부 회차 번호를 숫자별 '번' 음성으로 읽지 않으며, 지난 회차 당첨번호와 성적 안내도 기존 앵커 음성으로 재생합니다. 기존 조합·분석 원장은 보존됩니다.",
-  "noticeId": "LOTTO645-20261206-75398-ORIGINAL-ANCHOR-VOICE",
-  "publishedAt": "2026-12-06T17:00:00+09:00",
+  "notice": "⚓ 로또645 V75399 업데이트입니다. 다음 회차 미리보기를 기기 환경별로 분리해 저장하고, 홈 화면과 방송이 같은 회차별 조합을 사용합니다. 같은 기기에서 해당 회차를 다시 열어도 번호가 유지됩니다. 기존 구매·확정 조합과 과거 분석 원장은 보존됩니다. 미리보기는 실제 구매·당첨 보장이 아닙니다.",
+  "noticeId": "LOTTO645-20261206-75399-DEVICE-PREVIEW-FIX",
+  "publishedAt": "2026-12-06T20:41:15+09:00",
   "enabled": true
 }
