@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75392,
-  "versionName": "6.75 (V75392 · 회차 번호 앵커 음성 추가)",
+  "versionCode": 75393,
+  "versionName": "6.75 (V75393 · 금주 실전 회차 바로 방송)",
   "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
-  "notice": "⚓ 로또645 V75392 업데이트입니다. 방송 시작 인사 뒤에 화면에 표시된 회차 번호를 기존 여성 앵커 음성으로 함께 안내하도록 수정했습니다. 인사 화면에서 제N회 방송 제목을 중복 표시하지 않습니다. 기존 앵커 음성·화면 문장 동기화와 1252·1253 B14 분석 수정도 포함합니다. 기존 구매·분석 기록을 보존하며 신서 원문은 보완 자료입니다. 앱을 삭제하지 말고 덮어쓰기 업데이트하십시오.",
-  "noticeId": "LOTTO645-20261206-75392-ROUND-VOICE-ANNOUNCEMENT",
-  "publishedAt": "2026-12-06T14:35:00+09:00",
+  "notice": "⚓ 로또645 V75393 업데이트입니다. 홈 화면의 ‘금주 실전 회차’ 카드를 누르면 카드에 표시된 회차를 선택해 방송을 시작하도록 수정했습니다. 기존 분석·구매 기록은 보존됩니다. 방송 도입부 숫자 음성은 아직 ‘2번’으로 들릴 수 있으며, 요청하신 ‘제N회차’ 발음 수정은 이번 버전에 포함되지 않았습니다.",
+  "noticeId": "LOTTO645-20261206-75393-WEEKLY-ROUND-BROADCAST",
+  "publishedAt": "2026-12-06T14:58:00+09:00",
   "enabled": true
 }
