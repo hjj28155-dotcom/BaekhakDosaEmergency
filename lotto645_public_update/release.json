@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75403,
-  "versionName": "6.80 (V75403 · 설치 호환 수정)",
+  "versionCode": 75404,
+  "versionName": "6.81 (V75404 · 자료실 한눈에 보기)",
   "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
-  "notice": "⚓ 로또645 V75403 설치 호환 수정입니다. 일반 설치 오류 대응을 위해 기존 서명키의 v1·v2·v3 서명을 함께 적용했습니다. V75401 시작 오류 수정과 저장자료 보호를 유지하며 앱 자료를 초기화하지 않습니다. 설치가 계속 실패하면 설치 안내 화면을 보내 주세요. 당첨을 보장하지 않습니다.",
-  "noticeId": "LOTTO645-20261206-75403-INSTALL-COMPAT",
-  "publishedAt": "2026-12-06T22:36:00+09:00",
+  "notice": "⚓ 로또645 V75404 자료실 화면 개선입니다. 자료실의 14개 메뉴를 한 화면에 모아 보이도록 배치했습니다. 메뉴를 누르면 해당 상세 자료가 열립니다. 기존 통계·당첨·성적·구매 기록은 유지되며 앱 자료를 초기화하지 않습니다. 당첨을 보장하지 않습니다.",
+  "noticeId": "LOTTO645-20261206-75404-LIBRARY-OVERVIEW",
+  "publishedAt": "2026-12-06T22:56:00+09:00",
   "enabled": true
 }
