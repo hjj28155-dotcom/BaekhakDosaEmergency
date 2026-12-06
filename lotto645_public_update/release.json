@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75394,
-  "versionName": "6.75 (V75394 · 1252·1253 분석·방송 수정)",
+  "versionCode": 75395,
+  "versionName": "6.75 (V75395 · 자동 장면전환·앵커 동작 수정)",
   "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
-  "notice": "⚓ 로또645 V75394 업데이트입니다. 1252·1253회 B14 사후 분석과 방송 진입을 공식 결과 범위에 연결했습니다. 방송에서 4개 방 20조합을 확인하고, 화면 멘트와 일치하는 무료 기기 한국어 음성으로 안내합니다. 도입 회차도 ‘제1253회차’ 형식으로 읽습니다. 결과 화면에서 금주 실전 회차 화면으로 돌아갈 수 있으며, 기존 P2/R16·구매 기록은 보존됩니다.",
-  "noticeId": "LOTTO645-20261206-75394-1252-1253-ANALYSIS-BROADCAST",
-  "publishedAt": "2026-12-06T16:05:00+09:00",
+  "notice": "⚓ 로또645 V75395 업데이트입니다. 무료 기기 한국어 음성 재생 중 앵커 영상을 표시하고, 음성 종료 신호가 늦거나 누락되어도 다음 장면으로 자동 진행하도록 수정했습니다. 1252·1253회 분석·방송, 4개 방 20조합 표시, 결과 후 금주 회차 화면 복귀 수정도 포함합니다. 기존 분석·구매 기록은 보존됩니다.",
+  "noticeId": "LOTTO645-20261206-75395-AUTO-ADVANCE-ANCHOR",
+  "publishedAt": "2026-12-06T16:30:00+09:00",
   "enabled": true
 }
