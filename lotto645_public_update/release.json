@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75402,
-  "versionName": "6.79 (V75402 · 시작 오류 수정)",
+  "versionCode": 75403,
+  "versionName": "6.80 (V75403 · 설치 호환 수정)",
   "apkUrl": "https://drive.google.com/file/d/1g9a49ip9vr97oP8H8-ANMNV96m4DSOPu/view?usp=drivesdk",
-  "notice": "⚓ 로또645 V75402 시작 오류 수정입니다. V75401의 실패한 첫 실행 저장자료 초기화 스크립트를 제거했습니다. 이 수정본은 기존 앱 내부 저장자료를 지우거나 초기화하지 않습니다. V75401 오류 화면이 표시된 기기는 앱을 업데이트한 뒤 다시 실행해 주세요. V75401에서 이미 삭제된 기록은 이 수정본이 복원할 수 없습니다. 당첨을 보장하지 않습니다.",
-  "noticeId": "LOTTO645-20261206-75402-STARTUP-SAFE",
-  "publishedAt": "2026-12-06T22:03:00+09:00",
+  "notice": "⚓ 로또645 V75403 설치 호환 수정입니다. 일반 설치 오류 대응을 위해 기존 서명키의 v1·v2·v3 서명을 함께 적용했습니다. V75401 시작 오류 수정과 저장자료 보호를 유지하며 앱 자료를 초기화하지 않습니다. 설치가 계속 실패하면 설치 안내 화면을 보내 주세요. 당첨을 보장하지 않습니다.",
+  "noticeId": "LOTTO645-20261206-75403-INSTALL-COMPAT",
+  "publishedAt": "2026-12-06T22:36:00+09:00",
   "enabled": true
 }
