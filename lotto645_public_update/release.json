@@ -1,11 +1,1 @@
-{
-  "schema": "lotto645-update-v1",
-  "packageName": "com.hanghae.lotto645",
-  "versionCode": 75413,
-  "versionName": "6.90 (V75413 · B14 분석 백업 보완)",
-  "apkUrl": "https://drive.google.com/file/d/1KL999c-HXj9Xky013aEz64rHYCvh-jzw/view?usp=drivesdk",
-  "notice": "⚓ 로또645 V75413 업데이트입니다. 누적DB의 JSON·CSV 엔진 백업에 별도 저장되던 B14 재분석 회차 기록을 연결했습니다. 저장된 회차별 8수 후보, 20조합, 채점 결과, 공식 추첨번호와 통계 구간을 함께 내보냅니다. 기존 구매·확정·누적 원장과 공식 당첨번호는 변경하거나 초기화하지 않습니다. 백업 파일 안에서 B14 기록 회차 수를 확인할 수 있습니다. APK 서명 및 버전 정보 확인 완료. 실제 Android 설치 및 백업 파일 저장은 아직 기기에서 확인하지 않았습니다. 통계 연구 결과는 당첨을 보장하지 않습니다.",
-  "noticeId": "LOTTO645-20261207-75413-B14-EXPORT",
-  "publishedAt": "2026-12-07T16:04:40+09:00",
-  "enabled": true
-}
+{"schema":"lotto645-update-v1","packageName":"com.hanghae.lotto645","versionCode":75414,"versionName":"6.91 (V75414 · 분석기록 안내·재검증)","apkUrl":"https://drive.google.com/file/d/1KL999c-HXj9Xky013aEz64rHYCvh-jzw/view?usp=drivesdk","notice":"⚓ V75414 재검증 업데이트입니다. 분석기록 백업창에서 저장된 후보·조합 분석 회차와 공식 당첨번호 자료 회차를 구분해 안내합니다. 저장 분석 0회는 당첨번호 자료가 없다는 뜻이 아닙니다. 1~1253회 공식 당첨번호 자료 연속성과 번호 형식을 재검증했습니다. 1,223회 직전자료 검증에서 현재 8수 통계 후보가 무작위 기대치보다 낫다고 확인되지 않아 후보 선정 엔진은 변경하지 않았습니다. 기존 저장자료·구매·확정 조합·공식 당첨번호는 초기화하지 않습니다. APK 서명 및 버전 확인 완료. 실제 Android 설치와 기기 내 백업 저장은 별도 확인이 필요합니다. 통계는 당첨을 보장하지 않습니다.","noticeId":"LOTTO645-20261208-75414-REVALIDATION","publishedAt":"2026-12-08T10:16:00+09:00","enabled":true}
