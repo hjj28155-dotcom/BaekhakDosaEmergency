@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75424,
-  "versionName": "7.01 (V75424 · 마지막 성적 화면 글자 겹침 수정)",
+  "versionCode": 75425,
+  "versionName": "7.02 (V75425 · 성우 음성팩 적용)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ 마지막 누적 분석 성적·개선 점검 화면의 글자 크기와 등수표 높이, 간격을 조정했습니다. 기존 저장자료를 유지합니다.",
-  "noticeId": "LOTTO645-20261215-75424-REVIEW-LAYOUT",
-  "publishedAt": "2026-12-15T11:52:55.617Z",
+  "notice": "⚓ 오프닝, 화면 안내, 추출 근거, 확정과 결과 대기에 성우 MP3 음성팩을 적용했습니다. 방별 번호와 성적은 기기 한국어 음성으로 안내합니다. 마지막 성적 화면 배치를 조정하고 기존 저장자료를 유지합니다.",
+  "noticeId": "LOTTO645-20261215-75425-VOICEPACK",
+  "publishedAt": "2026-12-15T12:28:16.778Z",
   "enabled": true
 }
