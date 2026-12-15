@@ -1,1 +1,11 @@
-{"schema":"lotto645-update-v1","packageName":"com.hanghae.lotto645","versionCode":75423,"versionName":"7.00 (V75423 · 단일 한국어 방송 음성·앵커 정지)","apkUrl":"https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk","notice":"⚓ 모든 방송 멘트를 안드로이드 한국어 TTS 한 경로로 통일했습니다. 확정 장면의 무음 대기를 제거하고 멘트 종료·일시정지 시 앵커 영상을 즉시 정지합니다. 기존 저장자료는 유지합니다.","noticeId":"LOTTO645-20261215-75423-SINGLE-TTS","publishedAt":"2026-12-15T11:33:09.261Z","enabled":true}
+{
+  "schema": "lotto645-update-v1",
+  "packageName": "com.hanghae.lotto645",
+  "versionCode": 75424,
+  "versionName": "7.01 (V75424 · 마지막 성적 화면 글자 겹침 수정)",
+  "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
+  "notice": "⚓ 마지막 누적 분석 성적·개선 점검 화면의 글자 크기와 등수표 높이, 간격을 조정했습니다. 기존 저장자료를 유지합니다.",
+  "noticeId": "LOTTO645-20261215-75424-REVIEW-LAYOUT",
+  "publishedAt": "2026-12-15T11:52:55.617Z",
+  "enabled": true
+}
