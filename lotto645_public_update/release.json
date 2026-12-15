@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75426,
-  "versionName": "7.03 (V75426 · 단일 성우 음성·전체화면 배치)",
+  "versionCode": 75427,
+  "versionName": "7.04 (V75427 · 방송 자동 전환 수정)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ 활기찬 여성 성우 V3 녹음을 방송 멘트와 번호에 연결했습니다. 전체화면에서 화면 크기와 회전에 맞춰 방송 영역을 가운데 배치하도록 조정했습니다. 기존 저장자료를 유지합니다.",
-  "noticeId": "LOTTO645-20261215-75426-VOICE-FULLSCREEN",
-  "publishedAt": "2026-12-15T13:15:29.992Z",
+  "notice": "⚓ 방송 화면 안내와 추출 근거 등 고정 멘트를 번호 음성과 같은 재생 시계에 연결했습니다. 완료 이벤트가 누락되어도 실제 음원 재생 시간이 끝나면 다음 장면으로 이동하도록 수정했습니다. 기존 저장자료는 유지합니다.",
+  "noticeId": "LOTTO645-20261216-75427-AUTO-ADVANCE",
+  "publishedAt": "2026-12-15T16:08:29.761Z",
   "enabled": true
 }
