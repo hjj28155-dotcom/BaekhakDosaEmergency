@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75430,
-  "versionName": "7.07 (V75430 · 방송 화면·가로 전체화면 수정)",
+  "versionCode": 75431,
+  "versionName": "7.08 (V75431 · 후보 근거 음성 연동 스크롤)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ 후보 8수 카드의 화면 배치를 바로잡았습니다. 분석방 표를 앵커 위에 선명하게 표시하고, 조합 음성에 맞춰 행과 번호를 강조합니다. Android 전체화면은 가로 방향을 요청하며 방송 화면은 16:9 비율을 유지합니다. 기존 저장자료는 유지합니다.",
-  "noticeId": "LOTTO645-20261216-75430-LANDSCAPE-CUES",
-  "publishedAt": "2026-12-16T08:12:59.686Z",
+  "notice": "⚓ 후보 번호를 읽는 순서에 맞춰 근거판이 스크롤되고 해당 후보가 강조됩니다. 일시정지와 재생 위치 이동에도 표시를 맞춥니다. 기존 저장자료는 유지합니다.",
+  "noticeId": "LOTTO645-20261216-75431-BOARD-SCROLL",
+  "publishedAt": "2026-12-16T10:02:20.814Z",
   "enabled": true
 }
