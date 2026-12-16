@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75427,
-  "versionName": "7.04 (V75427 · 방송 자동 전환 수정)",
+  "versionCode": 75428,
+  "versionName": "7.05 (V75428 · 후보수 근거 표시)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ 방송 화면 안내와 추출 근거 등 고정 멘트를 번호 음성과 같은 재생 시계에 연결했습니다. 완료 이벤트가 누락되어도 실제 음원 재생 시간이 끝나면 다음 장면으로 이동하도록 수정했습니다. 기존 저장자료는 유지합니다.",
-  "noticeId": "LOTTO645-20261216-75427-AUTO-ADVANCE",
-  "publishedAt": "2026-12-15T16:08:29.761Z",
+  "notice": "⚓ 방송에서 저장 후보 8수와 통계 순위를 다시 대조합니다. 일치하면 방별 후보의 전체 출현 횟수, 보너스 횟수, 최근접 출현 차이와 상대점수를 표시합니다. 과거 회차는 사후 연구로 구분하며 기존 저장자료를 유지합니다.",
+  "noticeId": "LOTTO645-20261216-75428-CANDIDATE-EVIDENCE",
+  "publishedAt": "2026-12-16T06:39:25.247Z",
   "enabled": true
 }
