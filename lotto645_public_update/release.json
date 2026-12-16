@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75428,
-  "versionName": "7.05 (V75428 · 후보수 근거 표시)",
+  "versionCode": 75429,
+  "versionName": "7.06 (V75429 · 음성 재생·후보 카드 수정)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ 방송에서 저장 후보 8수와 통계 순위를 다시 대조합니다. 일치하면 방별 후보의 전체 출현 횟수, 보너스 횟수, 최근접 출현 차이와 상대점수를 표시합니다. 과거 회차는 사후 연구로 구분하며 기존 저장자료를 유지합니다.",
-  "noticeId": "LOTTO645-20261216-75428-CANDIDATE-EVIDENCE",
-  "publishedAt": "2026-12-16T06:39:25.247Z",
+  "notice": "⚓ 후보 근거 안내를 기존 여성 앵커의 전체 녹음으로 변경했습니다. 음성이 조기에 끝나면 장면을 유지하고 재시도합니다. 후보 8개 카드를 2열 4행으로 배치했습니다. 기존 저장자료를 유지합니다.",
+  "noticeId": "LOTTO645-20261216-75429-VOICE-LAYOUT",
+  "publishedAt": "2026-12-16T07:54:21.274Z",
   "enabled": true
 }
