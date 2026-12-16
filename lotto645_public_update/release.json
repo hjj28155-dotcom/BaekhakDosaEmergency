@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75435,
-  "versionName": "7.12 (V75435 · 사후 통계 안내·후보 중복 완화 선택)",
+  "versionCode": 75436,
+  "versionName": "7.13 (V75436 · 주간 방송 안내)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ 과거 재분석은 사후 통계 참고용임을 화면과 방송에 표시합니다. 방별 후보 8수는 공통이며 기기별로 5조합이 달라집니다. 새 미리보기에만 후보 중복 완화를 선택할 수 있습니다. 기존 저장자료는 유지합니다.",
-  "noticeId": "LOTTO645-75435-RETRO-DIVERSITY",
-  "publishedAt": "2026-12-16T15:04:16.710Z",
+  "notice": "⚓ 주간 방송에서 누적 성적 장면을 제외했습니다. 지난 회차 결과와 선장 기기의 저장 조합을 안내하고, 시청자 기기의 방별 5조합은 방송과 다를 수 있음을 표시합니다. AI 앵커 안내를 추가했습니다. 기존 저장자료는 유지합니다.",
+  "noticeId": "LOTTO645-75436-WEEKLY-BROADCAST",
+  "publishedAt": "2026-12-16T15:58:37.706Z",
   "enabled": true
 }
