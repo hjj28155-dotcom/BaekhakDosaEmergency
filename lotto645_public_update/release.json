@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75432,
-  "versionName": "7.09 (V75432 · 방송자료 공유·버전 표기 수정)",
+  "versionCode": 75433,
+  "versionName": "7.10 (V75433 · 저장 방송자료 공유 보완)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ 홈 버전과 업데이트 검사를 빌드에 맞췄습니다. 방송자료 공유에서 원본 기기의 저장 20조합을 내보내고 다른 기기에서 같은 JSON을 가져오면 동일한 조합을 방송할 수 있습니다. 지난 회차 조합도 원본이 있을 때 함께 표시합니다. 기존 저장자료는 유지합니다.",
-  "noticeId": "LOTTO645-20261216-75432-SHARED-BROADCAST",
-  "publishedAt": "2026-12-16T11:14:25.000Z",
+  "notice": "⚓ 홈 버전 표기를 실제 빌드와 맞췄습니다. 방송자료 공유에서 저장된 20조합을 JSON으로 내보내고 다른 기기에서 가져오면 같은 조합을 방송합니다. 성적관리에만 저장된 조합도 내보낼 수 있습니다. 기존 분석·구매 기록은 유지합니다.",
+  "noticeId": "LOTTO645-20261216-75433-SHARED-REVIEW",
+  "publishedAt": "2026-12-16T11:17:48.000Z",
   "enabled": true
 }
