@@ -1028,19 +1028,9 @@ searchEl.addEventListener("input", function (e) {
       } catch (e) {}
       var done = false;
       try { done = document.execCommand("copy"); } catch (e) { done = false; }
-      if (done) {
-        say("복사했어요. 카카오톡·문자에 붙여 넣으세요.");
-        return;
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(SHARE_TEXT).then(function () {
-          say("복사했어요. 카카오톡·문자에 붙여 넣으세요.");
-        }, function () {
-          say("위 글을 길게 눌러 ‘복사’를 골라 주세요.");
-        });
-        return;
-      }
-      say("위 글을 길게 눌러 ‘복사’를 골라 주세요.");
+      say(done
+        ? "복사했어요. 카카오톡·문자에 붙여 넣으세요."
+        : "위 글을 길게 눌러 ‘복사’를 골라 주세요.");
     });
   }
 })();
