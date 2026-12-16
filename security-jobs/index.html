@@ -297,7 +297,7 @@
     color: var(--muted);
     font-size: 17px;
   }
-
+  /* === 전국 필터 UI: start === */
   [hidden] { display: none !important; }
   .chip .cnt {
     font-weight: 700;
@@ -363,138 +363,30 @@
   }
   .card-top { display: flex; justify-content: space-between; }
   .phone-text { font-weight: 800; color: var(--navy); }
-
-  [hidden] { display: none !important; }
-  .chip .cnt {
-    font-weight: 700;
-    opacity: 0.72;
-    margin-left: 2px;
-  }
-  .subchips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin: 2px 0 10px;
-  }
-  .toggle {
-    padding: 8px 12px;
-    border-radius: 10px;
-    border: 1.5px solid var(--border);
-    background: var(--surface);
-    color: var(--text);
-    font-size: 14px;
-    font-weight: 700;
-    cursor: pointer;
-  }
-  .toggle.active {
-    background: var(--green-bg);
-    color: var(--green);
-    border-color: var(--green);
-  }
-  .jump-bar {
-    background: var(--navy-light);
-    border: 1.5px solid var(--border);
-    border-radius: var(--radius);
-    padding: 12px 14px;
-    margin-bottom: 12px;
-  }
-  .jump-label {
-    font-size: 14px;
-    font-weight: 800;
-    color: var(--navy);
-    margin-bottom: 8px;
-  }
-  .jump-links .btn {
+  /* 상단 요약 숫자 3개 = 필터 버튼 */
+  .stats-row button.stat-box {
     display: block;
     width: 100%;
-  }
-  .region-link-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 8px;
-    margin-top: 10px;
-  }
-  @media (min-width: 560px) {
-    .region-link-grid { grid-template-columns: repeat(4, 1fr); }
-  }
-  .region-link-grid .btn {
-    padding: 10px 6px;
-    font-size: 14px;
-  }
-  .job-id {
-    font-family: 'JetBrains Mono', ui-monospace, monospace;
-    font-size: 13px;
-    color: var(--muted);
-    overflow-wrap: anywhere;
-  }
-  .card-top { display: flex; justify-content: space-between; }
-  .phone-text { font-weight: 800; color: var(--navy); }
-
-  [hidden] { display: none !important; }
-  .chip .cnt {
-    font-weight: 700;
-    opacity: 0.72;
-    margin-left: 2px;
-  }
-  .subchips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin: 2px 0 10px;
-  }
-  .toggle {
-    padding: 8px 12px;
-    border-radius: 10px;
-    border: 1.5px solid var(--border);
-    background: var(--surface);
-    color: var(--text);
-    font-size: 14px;
-    font-weight: 700;
+    appearance: none;
+    -webkit-appearance: none;
+    font: inherit;
+    color: inherit;
     cursor: pointer;
+    border: 1.5px solid rgba(255,255,255,0.22);
+    touch-action: manipulation;
+    transition: background 0.15s, border-color 0.15s, box-shadow 0.15s, transform 0.08s;
   }
-  .toggle.active {
-    background: var(--green-bg);
-    color: var(--green);
-    border-color: var(--green);
+  .stat-box .stat-num, .stat-box .stat-label { display: block; }
+  .stat-box .stat-label { word-break: keep-all; line-height: 1.3; }
+  .stat-box:active { transform: translateY(1px); background: rgba(255,255,255,0.26); }
+  .stat-box:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+  .stat-box.active {
+    background: rgba(59,130,246,0.42);
+    border-color: #93c5fd;
+    box-shadow: 0 0 0 2px rgba(147,197,253,0.5);
   }
-  .jump-bar {
-    background: var(--navy-light);
-    border: 1.5px solid var(--border);
-    border-radius: var(--radius);
-    padding: 12px 14px;
-    margin-bottom: 12px;
-  }
-  .jump-label {
-    font-size: 14px;
-    font-weight: 800;
-    color: var(--navy);
-    margin-bottom: 8px;
-  }
-  .jump-links .btn {
-    display: block;
-    width: 100%;
-  }
-  .region-link-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 8px;
-    margin-top: 10px;
-  }
-  @media (min-width: 560px) {
-    .region-link-grid { grid-template-columns: repeat(4, 1fr); }
-  }
-  .region-link-grid .btn {
-    padding: 10px 6px;
-    font-size: 14px;
-  }
-  .job-id {
-    font-family: 'JetBrains Mono', ui-monospace, monospace;
-    font-size: 13px;
-    color: var(--muted);
-    overflow-wrap: anywhere;
-  }
-  .card-top { display: flex; justify-content: space-between; }
-  .phone-text { font-weight: 800; color: var(--navy); }
+  .stat-box.active .stat-label { color: #ffffff; font-weight: 700; }
+  /* === 전국 필터 UI: end === */
 
   /* === GitHub Pages 전용: 카드별 고용24 공고 바로 열기 버튼 === */
   .actions .btn-work24 {
@@ -532,19 +424,19 @@
       <div class="badge-top">고용24 전국 16개 시·도 공고 · 2026-12-16 업데이트</div>
       <h1>🛡️ 전국 경비원 일자리 모음</h1>
       <p class="sub">전국 시·도별 경비·보안 일자리를 큰 글씨로 한눈에 보고 바로 지원하세요</p>
-      <div class="stats-row">
-        <div class="stat-box">
-          <div class="stat-num" id="stat-total">349</div>
-          <div class="stat-label">전국 공고</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num" id="stat-nodoc">0</div>
-          <div class="stat-label" id="stat-nodoc-label">이수증만 가능</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num" id="stat-applied">0</div>
-          <div class="stat-label">지원 표시한 곳</div>
-        </div>
+      <div class="stats-row" id="statsRow">
+        <button type="button" class="stat-box" data-stat="all" aria-pressed="true" aria-label="공고 전체 보기">
+          <span class="stat-num" id="stat-total">349</span>
+          <span class="stat-label" id="stat-total-label">전국 공고</span>
+        </button>
+        <button type="button" class="stat-box" data-stat="easy" aria-pressed="false" aria-label="이수증만 가능한 공고만 보기">
+          <span class="stat-num" id="stat-nodoc">0</span>
+          <span class="stat-label" id="stat-nodoc-label">이수증만 가능</span>
+        </button>
+        <button type="button" class="stat-box" data-stat="applied" aria-pressed="false" aria-label="지원 표시한 곳만 보기">
+          <span class="stat-num" id="stat-applied">0</span>
+          <span class="stat-label">지원 표시한 곳</span>
+        </button>
       </div>
     </div>
   </header>
@@ -720,9 +612,14 @@ function matchesRegion(job) {
   return currentRegion === "__all__" || job.region === currentRegion;
 }
 
-function matchesFilters(job) {
+function matchesScope(job) {
   if (!matchesRegion(job)) return false;
   if (currentRegion === "부산" && !inBusanGroup(job)) return false;
+  return true;
+}
+
+function matchesFilters(job) {
+  if (!matchesScope(job)) return false;
   if (easyOnly && !isEasy(job)) return false;
   if (appliedOnly && !isApplied(job)) return false;
   return true;
@@ -749,12 +646,7 @@ function updateJumpBar() {
 
 function render() {
   const listEl = document.getElementById("job-list");
-  let appliedCount = 0;
   let easyCount = 0;
-
-  JOBS.forEach(function (j) {
-    if (isApplied(j)) appliedCount++;
-  });
 
   const q = searchTerm.toLowerCase();
   const filtered = JOBS.filter(function (j) {
@@ -769,12 +661,21 @@ function render() {
 
   filtered.forEach(function (j) { if (isEasy(j)) easyCount++; });
 
-  const inRegion = JOBS.filter(matchesRegion);
+  const inRegion = JOBS.filter(matchesScope);
   const easyInRegion = inRegion.filter(isEasy).length;
-  document.getElementById("stat-total").textContent = JOBS.length;
+  const appliedInRegion = inRegion.filter(isApplied).length;
+  const scopeName = currentRegion === "__all__" ? "전국" : currentRegion;
+  document.getElementById("stat-total").textContent = inRegion.length;
+  document.getElementById("stat-total-label").textContent = scopeName + " 공고";
   document.getElementById("stat-nodoc").textContent = easyInRegion;
-  document.getElementById("stat-nodoc-label").textContent = (currentRegion === "__all__" ? "전국" : currentRegion) + " · 이수증만";
-  document.getElementById("stat-applied").textContent = appliedCount;
+  document.getElementById("stat-nodoc-label").textContent = scopeName + " · 이수증만";
+  document.getElementById("stat-applied").textContent = appliedInRegion;
+  const statAllBtn = document.querySelector('.stat-box[data-stat="all"]');
+  if (statAllBtn) statAllBtn.setAttribute("aria-label", scopeName + " 공고 " + inRegion.length + "건 모두 보기");
+  const statEasyBtn = document.querySelector('.stat-box[data-stat="easy"]');
+  if (statEasyBtn) statEasyBtn.setAttribute("aria-label", scopeName + " 이수증만 가능 " + easyInRegion + "건만 보기");
+  const statAppliedBtn = document.querySelector('.stat-box[data-stat="applied"]');
+  if (statAppliedBtn) statAppliedBtn.setAttribute("aria-label", scopeName + " 지원 표시한 곳 " + appliedInRegion + "건만 보기");
 
   let label = regionLabel();
   const extras = [];
@@ -840,8 +741,52 @@ function syncControls() {
   document.querySelectorAll("#busanGroups .toggle").forEach(function (b) {
     b.classList.toggle("active", b.dataset.bgroup === busanGroup);
   });
+  function syncStat(sel, on) {
+    const el = document.querySelector(sel);
+    if (!el) return;
+    el.classList.toggle("active", on);
+    el.setAttribute("aria-pressed", on ? "true" : "false");
+  }
+  syncStat('.stat-box[data-stat="easy"]', easyOnly);
+  syncStat('.stat-box[data-stat="applied"]', appliedOnly);
+  syncStat('.stat-box[data-stat="all"]', !easyOnly && !appliedOnly && !searchTerm && !(currentRegion === "부산" && busanGroup !== "all"));
   updateJumpBar();
 }
+
+function scrollToList() {
+  const head = document.querySelector(".list-head") || document.getElementById("job-list");
+  if (!head || typeof head.scrollIntoView !== "function") return;
+  try { head.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  catch (err) { head.scrollIntoView(); }
+}
+
+document.getElementById("statsRow").addEventListener("click", function (e) {
+  const btn = e.target.closest(".stat-box");
+  if (!btn) return;
+  const which = btn.dataset.stat;
+  if (which === "all") {
+    easyOnly = false;
+    appliedOnly = false;
+    searchTerm = "";
+    if (searchEl.value) searchEl.value = "";
+    if (currentRegion === "부산" && busanGroup !== "all") {
+      busanGroup = "all";
+      sSet("nation_sec_bgroup", busanGroup);
+    }
+    sSet("nation_sec_easy", "0");
+    sSet("nation_sec_applied", "0");
+    sSet("nation_sec_search", "");
+  } else if (which === "easy") {
+    easyOnly = !easyOnly;
+    sSet("nation_sec_easy", easyOnly ? "1" : "0");
+  } else if (which === "applied") {
+    appliedOnly = !appliedOnly;
+    sSet("nation_sec_applied", appliedOnly ? "1" : "0");
+  }
+  syncControls();
+  render();
+  scrollToList();
+});
 
 document.getElementById("chips").addEventListener("click", function (e) {
   const btn = e.target.closest(".chip");
@@ -882,6 +827,7 @@ document.getElementById("job-list").addEventListener("click", function (e) {
 searchEl.addEventListener("input", function (e) {
   searchTerm = e.target.value.trim();
   sSet("nation_sec_search", searchTerm);
+  syncControls();
   render();
 });
 
