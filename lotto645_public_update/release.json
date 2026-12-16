@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75436,
-  "versionName": "7.13 (V75436 · 주간 방송 안내)",
+  "versionCode": 75437,
+  "versionName": "7.14 (V75437 · 방송 멘트 순서)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ 주간 방송에서 누적 성적 장면을 제외했습니다. 지난 회차 결과와 선장 기기의 저장 조합을 안내하고, 시청자 기기의 방별 5조합은 방송과 다를 수 있음을 표시합니다. AI 앵커 안내를 추가했습니다. 기존 저장자료는 유지합니다.",
-  "noticeId": "LOTTO645-75436-WEEKLY-BROADCAST",
-  "publishedAt": "2026-12-16T15:58:37.706Z",
+  "notice": "⚓ 방송 오프닝에 통계 참고 및 당첨 비보장 안내를 넣었습니다. 지난 회차 번호와 저장 조합 대조 후 적중·낙첨 멘트를 안내하고 이번 회차로 넘어갑니다. 과거 회차는 확정 발표 뒤 해당 회차 결과를 대조합니다. 기존 저장자료는 유지합니다.",
+  "noticeId": "LOTTO645-75437-BROADCAST-SEQUENCE",
+  "publishedAt": "2026-12-16T16:35:57.246Z",
   "enabled": true
 }
