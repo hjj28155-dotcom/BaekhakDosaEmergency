@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75429,
-  "versionName": "7.06 (V75429 · 음성 재생·후보 카드 수정)",
+  "versionCode": 75430,
+  "versionName": "7.07 (V75430 · 방송 화면·가로 전체화면 수정)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ 후보 근거 안내를 기존 여성 앵커의 전체 녹음으로 변경했습니다. 음성이 조기에 끝나면 장면을 유지하고 재시도합니다. 후보 8개 카드를 2열 4행으로 배치했습니다. 기존 저장자료를 유지합니다.",
-  "noticeId": "LOTTO645-20261216-75429-VOICE-LAYOUT",
-  "publishedAt": "2026-12-16T07:54:21.274Z",
+  "notice": "⚓ 후보 8수 카드의 화면 배치를 바로잡았습니다. 분석방 표를 앵커 위에 선명하게 표시하고, 조합 음성에 맞춰 행과 번호를 강조합니다. Android 전체화면은 가로 방향을 요청하며 방송 화면은 16:9 비율을 유지합니다. 기존 저장자료는 유지합니다.",
+  "noticeId": "LOTTO645-20261216-75430-LANDSCAPE-CUES",
+  "publishedAt": "2026-12-16T08:12:59.686Z",
   "enabled": true
 }
