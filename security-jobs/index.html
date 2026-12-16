@@ -420,6 +420,84 @@
   .app-footer strong { color: var(--text); }
   .app-footer a { color: var(--blue); font-weight: 700; text-decoration: underline; }
   /* === 정부 비공식 안내 · 출처 · 개인정보처리방침: end === */
+  /* === 지인에게 앱 보내기: start === */
+  .share-app-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    margin-top: 12px;
+    min-height: 54px;
+    padding: 15px 16px;
+    border: 2px solid #fbbf24;
+    border-radius: 14px;
+    background: #fbbf24;
+    color: #3b2500;
+    font: inherit;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    cursor: pointer;
+    touch-action: manipulation;
+    box-shadow: 0 3px 0 rgba(0,0,0,0.20);
+  }
+  .share-app-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(0,0,0,0.20); }
+  .share-app-btn:focus-visible { outline: 3px solid #93c5fd; outline-offset: 3px; }
+  .share-app-fallback {
+    margin-top: 10px;
+    padding: 12px 14px;
+    border: 1.5px solid #fbbf24;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #111827;
+  }
+  .share-app-fallback-title {
+    margin: 0 0 8px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.55;
+    color: #4a2b04;
+    word-break: keep-all;
+  }
+  .share-app-copy {
+    display: block;
+    width: 100%;
+    min-height: 118px;
+    padding: 10px 12px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    background: #f8fafc;
+    color: #111827;
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    resize: vertical;
+  }
+  .share-app-copy-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+  }
+  .share-app-copy-btn {
+    min-height: 44px;
+    padding: 10px 18px;
+    border: 1.5px solid #1d4ed8;
+    border-radius: 10px;
+    background: #1d4ed8;
+    color: #ffffff;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .share-app-copy-btn:active { filter: brightness(0.94); }
+  .share-app-status { margin: 0; font-size: 14px; font-weight: 700; color: #0f766e; }
+  /* === 지인에게 앱 보내기: end === */
 
   /* === GitHub Pages 전용: 카드별 고용24 공고 바로 열기 버튼 === */
   .actions .btn-work24 {
@@ -470,6 +548,15 @@
           <span class="stat-num" id="stat-applied">0</span>
           <span class="stat-label">지원 표시한 곳</span>
         </button>
+      </div>
+      <button type="button" id="shareAppBtn" class="share-app-btn" aria-expanded="false" aria-controls="shareAppFallback">📤 지인에게 이 앱 보내기</button>
+      <div class="share-app-fallback" id="shareAppFallback" hidden>
+        <p class="share-app-fallback-title">보내실 내용입니다. 아래 글을 길게 눌러 복사한 뒤 카카오톡·문자에 붙여 넣어 주세요.</p>
+        <textarea class="share-app-copy" id="shareAppText" readonly aria-label="지인에게 보낼 내용"></textarea>
+        <div class="share-app-copy-actions">
+          <button type="button" class="share-app-copy-btn" id="shareAppCopy">내용 복사하기</button>
+          <p class="share-app-status" id="shareAppStatus" role="status" aria-live="polite"></p>
+        </div>
       </div>
     </div>
   </header>
@@ -872,6 +959,92 @@ searchEl.addEventListener("input", function (e) {
   syncControls();
   render();
 });
+
+/* === 지인에게 앱 보내기: start === */
+(function () {
+  var APK_URL = "https://hjj28155-dotcom.github.io/BaekhakDosaEmergency/security-jobs/security-jobs-v1.2.apk";
+  var WEB_URL = "https://hjj28155-dotcom.github.io/BaekhakDosaEmergency/security-jobs/";
+  var SHARE_TITLE = "전국 경비원 일자리 모음";
+  var SHARE_TEXT = "[" + SHARE_TITLE + "]\n"
+    + "전국 16개 시·도 경비·보안 일자리를 큰 글씨로 한눈에 보고 바로 지원할 수 있는 앱이에요.\n"
+    + "▶ 휴대폰에 설치(안드로이드): " + APK_URL + "\n"
+    + "▶ 브라우저에서 바로 보기: " + WEB_URL + "\n"
+    + "(고용24에 공개된 채용 정보를 모아 안내하는 민간 정보 서비스입니다)";
+
+  var btn = document.getElementById("shareAppBtn");
+  if (!btn) return;
+  var box = document.getElementById("shareAppFallback");
+  var field = document.getElementById("shareAppText");
+  var copyBtn = document.getElementById("shareAppCopy");
+  var status = document.getElementById("shareAppStatus");
+  if (field) field.value = SHARE_TEXT;
+
+  function say(msg) {
+    if (status) status.textContent = msg;
+  }
+
+  function showFallback() {
+    if (!box) return;
+    box.hidden = false;
+    btn.setAttribute("aria-expanded", "true");
+    say("");
+    if (field) {
+      try {
+        field.focus();
+        field.select();
+      } catch (e) {}
+    }
+    try { box.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+  }
+
+  btn.addEventListener("click", function () {
+    // 1) 안드로이드 앱 안에서는 앱이 공유 창(카카오톡·문자 등)을 바로 연다.
+    var bridge = window.AndroidBridge;
+    if (bridge && typeof bridge.shareApp === "function") {
+      try {
+        bridge.shareApp(SHARE_TEXT);
+        return;
+      } catch (e) {}
+    }
+    // 2) 브라우저·다른 앱에서는 기기의 공유 기능을 쓴다.
+    if (navigator.share) {
+      try {
+        var p = navigator.share({ title: SHARE_TITLE, text: SHARE_TEXT });
+        if (p && typeof p.catch === "function") p.catch(function () {});
+        return;
+      } catch (e) {}
+    }
+    // 3) 공유 기능이 없으면 화면 안에 복사할 글을 보여 준다.
+    showFallback();
+  });
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      if (!field) return;
+      try {
+        field.focus();
+        field.select();
+        field.setSelectionRange(0, field.value.length);
+      } catch (e) {}
+      var done = false;
+      try { done = document.execCommand("copy"); } catch (e) { done = false; }
+      if (done) {
+        say("복사했어요. 카카오톡·문자에 붙여 넣으세요.");
+        return;
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(SHARE_TEXT).then(function () {
+          say("복사했어요. 카카오톡·문자에 붙여 넣으세요.");
+        }, function () {
+          say("위 글을 길게 눌러 ‘복사’를 골라 주세요.");
+        });
+        return;
+      }
+      say("위 글을 길게 눌러 ‘복사’를 골라 주세요.");
+    });
+  }
+})();
+/* === 지인에게 앱 보내기: end === */
 
 syncControls();
 render();
