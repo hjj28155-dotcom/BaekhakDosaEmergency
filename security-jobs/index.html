@@ -387,6 +387,39 @@
   }
   .stat-box.active .stat-label { color: #ffffff; font-weight: 700; }
   /* === 전국 필터 UI: end === */
+  /* === 정부 비공식 안내 · 출처 · 개인정보처리방침: start === */
+  .gov-notice {
+    max-width: 960px;
+    margin: 14px auto 0;
+    padding: 13px 16px;
+    border: 1.5px solid #b45309;
+    border-left: 7px solid #b45309;
+    border-radius: 12px;
+    background: #fffbeb;
+    color: #4a2b04;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.55;
+    letter-spacing: -0.01em;
+  }
+  .gov-notice a { color: #1d4ed8; text-decoration: underline; }
+  @media (prefers-color-scheme: dark) {
+    .gov-notice { background: #2b1d05; border-color: #fbbf24; border-left-color: #fbbf24; color: #fde68a; }
+    .gov-notice a { color: #93c5fd; }
+  }
+  .app-footer {
+    max-width: 960px;
+    margin: 6px auto 0;
+    padding: 18px 16px 26px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  .app-footer p { margin: 0 0 8px; }
+  .app-footer strong { color: var(--text); }
+  .app-footer a { color: var(--blue); font-weight: 700; text-decoration: underline; }
+  /* === 정부 비공식 안내 · 출처 · 개인정보처리방침: end === */
 
   /* === GitHub Pages 전용: 카드별 고용24 공고 바로 열기 버튼 === */
   .actions .btn-work24 {
@@ -442,6 +475,8 @@
   </header>
 
   <main>
+    <p class="gov-notice" role="note">※ 본 앱은 고용노동부·고용24 등 정부 기관의 공식 앱이 아니며, 고용24(work24.go.kr)에 공개된 채용 정보를 구직자가 보기 쉽게 모아 안내하는 민간 정보 서비스입니다.</p>
+
     <input type="search" id="search" class="search-box" placeholder="시·도(부산, 서울), 동네, 아파트명, 회사, 급여 검색...">
 
     <div class="chips-wrap" id="chips">
@@ -539,6 +574,13 @@
       </div>
     </div>
     <p class="source-note">출처: 고용24(work24.go.kr) 공개 채용정보 · 2026-12-16 기준 · 공고는 수시로 마감될 수 있습니다</p>
+
+    <footer class="app-footer">
+      <p><strong>전국 경비원 일자리</strong>는 개인이 만든 민간 정보 서비스입니다. 정부·공공기관과 아무런 관련이 없습니다.</p>
+      <p>※ 본 앱은 고용노동부·고용24 등 정부 기관의 공식 앱이 아니며, 고용24(work24.go.kr)에 공개된 채용 정보를 구직자가 보기 쉽게 모아 안내하는 민간 정보 서비스입니다.</p>
+      <p>자료 출처: 고용24(work24.go.kr) 공개 채용정보. 공고 내용은 바뀌거나 조기 마감될 수 있으니 지원 전에 고용24 원문을 꼭 확인하세요.</p>
+      <p>문의: hjj28155@gmail.com · <a href="https://hjj28155-dotcom.github.io/BaekhakDosaEmergency/security-jobs/privacy.html">개인정보처리방침</a></p>
+    </footer>
   </main>
 
 <script>
