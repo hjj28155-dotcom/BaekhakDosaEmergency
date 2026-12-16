@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75431,
-  "versionName": "7.08 (V75431 · 후보 근거 음성 연동 스크롤)",
+  "versionCode": 75432,
+  "versionName": "7.09 (V75432 · 방송자료 공유·버전 표기 수정)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ 후보 번호를 읽는 순서에 맞춰 근거판이 스크롤되고 해당 후보가 강조됩니다. 일시정지와 재생 위치 이동에도 표시를 맞춥니다. 기존 저장자료는 유지합니다.",
-  "noticeId": "LOTTO645-20261216-75431-BOARD-SCROLL",
-  "publishedAt": "2026-12-16T10:02:20.814Z",
+  "notice": "⚓ 홈 버전과 업데이트 검사를 빌드에 맞췄습니다. 방송자료 공유에서 원본 기기의 저장 20조합을 내보내고 다른 기기에서 같은 JSON을 가져오면 동일한 조합을 방송할 수 있습니다. 지난 회차 조합도 원본이 있을 때 함께 표시합니다. 기존 저장자료는 유지합니다.",
+  "noticeId": "LOTTO645-20261216-75432-SHARED-BROADCAST",
+  "publishedAt": "2026-12-16T11:14:25.000Z",
   "enabled": true
 }
