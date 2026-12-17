@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75437,
-  "versionName": "7.14 (V75437 · 방송 멘트 순서)",
+  "versionCode": 75438,
+  "versionName": "7.15 (V75438 · V3 성우 음성 통일)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ 방송 오프닝에 통계 참고 및 당첨 비보장 안내를 넣었습니다. 지난 회차 번호와 저장 조합 대조 후 적중·낙첨 멘트를 안내하고 이번 회차로 넘어갑니다. 과거 회차는 확정 발표 뒤 해당 회차 결과를 대조합니다. 기존 저장자료는 유지합니다.",
-  "noticeId": "LOTTO645-75437-BROADCAST-SEQUENCE",
-  "publishedAt": "2026-12-16T16:35:57.246Z",
+  "notice": "⚓ V75438은 방송 멘트를 활기찬 여성 V3 성우 녹음으로 통일했습니다. 음원이 없을 때 기기 TTS로 전환하지 않습니다. 제1200~1400회는 회차별 통문장 음원을 사용하며 범위 밖은 녹음 조각으로 안내합니다. 기존 저장자료는 유지합니다.",
+  "noticeId": "LOTTO645-75438-V3-VOICE",
+  "publishedAt": "2026-12-17T08:49:26.768Z",
   "enabled": true
 }
