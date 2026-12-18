@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75438,
-  "versionName": "7.15 (V75438 · V3 성우 음성 통일)",
+  "versionCode": 75439,
+  "versionName": "7.16 (V75439 · 회차 통문장 음성 개선)",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ V75438은 방송 멘트를 활기찬 여성 V3 성우 녹음으로 통일했습니다. 음원이 없을 때 기기 TTS로 전환하지 않습니다. 제1200~1400회는 회차별 통문장 음원을 사용하며 범위 밖은 녹음 조각으로 안내합니다. 기존 저장자료는 유지합니다.",
-  "noticeId": "LOTTO645-75438-V3-VOICE",
-  "publishedAt": "2026-12-17T08:49:26.768Z",
+  "notice": "⚓ V75439는 제1250~1270회 오프닝·지난 회차·회차 소개·성적 안내를 활기찬 여성 V3 통문장 녹음으로 연결했습니다. 범위 밖은 기존 성우 음원을 사용하며 기기 TTS로 전환하지 않습니다. 기존 저장자료는 유지합니다.",
+  "noticeId": "LOTTO645-75439-FULL-SENTENCES",
+  "publishedAt": "2026-12-18T07:44:25.612Z",
   "enabled": true
 }
