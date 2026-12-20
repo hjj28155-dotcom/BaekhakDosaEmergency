@@ -1,11 +1,11 @@
 {
   "schema": "lotto645-update-v1",
   "packageName": "com.hanghae.lotto645",
-  "versionCode": 75440,
-  "versionName": "7.17",
+  "versionCode": 75441,
+  "versionName": "7.18",
   "apkUrl": "https://drive.google.com/file/d/1tgOaCZHIYUM6xDih295BeHPpe2n7yvoA/view?usp=drivesdk",
-  "notice": "⚓ V75440 긴급 패치: 제1255회 공식 결과 반영, 제1256회 방송 시작 오류 및 제1255회 동결 미리보기·채점 연결 복구. 기존 기기 B14 원장과 동결 조합은 그대로 유지합니다. 앱을 삭제하지 말고 덮어쓰기 업데이트하십시오.",
-  "noticeId": "LOTTO645-75440-B14-TAIL-FROZEN-PREVIEW",
-  "publishedAt": "2026-12-20T06:18:23.049Z",
+  "notice": "⚓ V75441: 독립 정예 5조합 참고 화면 추가(30수 분산, 홀짝·구간 강제 해제). 기존 4방 20조합 방송, B14 원장·B8 동결 미리보기, 한국어 통문장 음성은 유지됩니다. 당첨 확률 개선을 보장하지 않습니다. 앱 삭제 없이 덮어쓰기 업데이트하십시오.",
+  "noticeId": "LOTTO645-75441-FIVE-RESEARCH",
+  "publishedAt": "2026-12-20T10:47:51.917Z",
   "enabled": true
 }
